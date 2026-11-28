@@ -1,8 +1,8 @@
 # 📊 Live Forex Dashboard — Auto-Updated 2x Daily
 
-> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-11-27 21:45 UTC** (2026-11-28 03:15 AM IST)
+> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-11-28 16:31 UTC** (2026-11-28 10:01 PM IST)
 >
-> 🔄 Run ID: `20261127214527` — _(guarantees daily commit streak)_
+> 🔄 Run ID: `20261128163107` — _(guarantees daily commit streak)_
 >
 > *"Markets are never wrong — opinions often are."* — Jesse Livermore
 
@@ -12,10 +12,10 @@
 
 | Session | Hours (UTC) | Local Time | Status |
 |---------|-------------|------------|--------|
-| 🗼 Tokyo | 00:00 – 09:00 UTC | 06:45 AM | 🔴 Closed |
-| 🇬🇧 London | 08:00 – 17:00 UTC | 09:45 PM | 🔴 Closed |
-| 🇺🇸 New York | 13:00 – 22:00 UTC | 04:45 PM | 🟢 **OPEN** |
-| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 08:45 AM | 🔴 Closed |
+| 🗼 Tokyo | 00:00 – 09:00 UTC | 01:31 AM | 🔴 Closed |
+| 🇬🇧 London | 08:00 – 17:00 UTC | 04:31 PM | 🟢 **OPEN** |
+| 🇺🇸 New York | 13:00 – 22:00 UTC | 11:31 AM | 🟢 **OPEN** |
+| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 03:31 AM | 🔴 Closed |
 
 
 ## 🔥 Best Times to Trade (Session Overlaps)
@@ -33,15 +33,15 @@
 
 | Pair | Price | Day High | Day Low | Change | Sentiment |
 |------|-------|----------|---------|--------|-----------|
-| 🇪🇺🇺🇸 EUR/USD | `1.09325` | — | — | — | — |
-| 🇬🇧🇺🇸 GBP/USD | `1.30950` | — | — | — | — |
-| 🇺🇸🇯🇵 USD/JPY | `159.57` | — | — | — | — |
-| 🇺🇸🇨🇭 USD/CHF | `0.83614` | — | — | — | — |
-| 🇦🇺🇺🇸 AUD/USD | `0.66473` | — | — | — | — |
-| 🇺🇸🇨🇦 USD/CAD | `1.42495` | — | — | — | — |
-| 🇳🇿🇺🇸 NZD/USD | `0.54650` | — | — | — | — |
-| 🇪🇺🇬🇧 EUR/GBP | `0.83486` | — | — | — | — |
-| 🇪🇺🇯🇵 EUR/JPY | — | — | — | — | — |
+| 🇪🇺🇺🇸 EUR/USD | `1.09473` | — | — | — | — |
+| 🇬🇧🇺🇸 GBP/USD | `1.31012` | — | — | — | — |
+| 🇺🇸🇯🇵 USD/JPY | `159.56` | — | — | — | — |
+| 🇺🇸🇨🇭 USD/CHF | `0.83599` | — | — | — | — |
+| 🇦🇺🇺🇸 AUD/USD | `0.66506` | — | — | — | — |
+| 🇺🇸🇨🇦 USD/CAD | `1.42642` | — | — | — | — |
+| 🇳🇿🇺🇸 NZD/USD | `0.54651` | — | — | — | — |
+| 🇪🇺🇬🇧 EUR/GBP | `0.83559` | — | — | — | — |
+| 🇪🇺🇯🇵 EUR/JPY | `174.68` | — | — | — | — |
 | 🇬🇧🇯🇵 GBP/JPY | — | — | — | — | — |
 | 🇦🇺🇯🇵 AUD/JPY | — | — | — | — | — |
 | 🇪🇺🇦🇺 EUR/AUD | — | — | — | — | — |
