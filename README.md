@@ -1,8 +1,8 @@
 # 📊 Live Forex Dashboard — Auto-Updated 2x Daily
 
-> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-04 21:17 UTC** (2026-12-05 02:47 AM IST)
+> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-05 16:43 UTC** (2026-12-05 10:13 PM IST)
 >
-> 🔄 Run ID: `20261204211732` — _(guarantees daily commit streak)_
+> 🔄 Run ID: `20261205164315` — _(guarantees daily commit streak)_
 >
 > *"Markets are never wrong — opinions often are."* — Jesse Livermore
 
@@ -12,10 +12,10 @@
 
 | Session | Hours (UTC) | Local Time | Status |
 |---------|-------------|------------|--------|
-| 🗼 Tokyo | 00:00 – 09:00 UTC | 06:17 AM | 🔴 Closed |
-| 🇬🇧 London | 08:00 – 17:00 UTC | 09:17 PM | 🔴 Closed |
-| 🇺🇸 New York | 13:00 – 22:00 UTC | 04:17 PM | 🟢 **OPEN** |
-| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 08:17 AM | 🔴 Closed |
+| 🗼 Tokyo | 00:00 – 09:00 UTC | 01:43 AM | 🔴 Closed |
+| 🇬🇧 London | 08:00 – 17:00 UTC | 04:43 PM | 🟢 **OPEN** |
+| 🇺🇸 New York | 13:00 – 22:00 UTC | 11:43 AM | 🟢 **OPEN** |
+| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 03:43 AM | 🔴 Closed |
 
 
 ## 🔥 Best Times to Trade (Session Overlaps)
@@ -33,14 +33,14 @@
 
 | Pair | Price | Day High | Day Low | Change | Sentiment |
 |------|-------|----------|---------|--------|-----------|
-| 🇪🇺🇺🇸 EUR/USD | `1.08293` | — | — | — | — |
-| 🇬🇧🇺🇸 GBP/USD | `1.29899` | — | — | — | — |
-| 🇺🇸🇯🇵 USD/JPY | `160.67` | — | — | — | — |
+| 🇪🇺🇺🇸 EUR/USD | `1.08278` | — | — | — | — |
+| 🇬🇧🇺🇸 GBP/USD | `1.29895` | — | — | — | — |
+| 🇺🇸🇯🇵 USD/JPY | `160.70` | — | — | — | — |
 | 🇺🇸🇨🇭 USD/CHF | `0.85237` | — | — | — | — |
-| 🇦🇺🇺🇸 AUD/USD | `0.65812` | — | — | — | — |
-| 🇺🇸🇨🇦 USD/CAD | `1.42288` | — | — | — | — |
-| 🇳🇿🇺🇸 NZD/USD | `0.53779` | — | — | — | — |
-| 🇪🇺🇬🇧 EUR/GBP | `0.83367` | — | — | — | — |
+| 🇦🇺🇺🇸 AUD/USD | `0.65832` | — | — | — | — |
+| 🇺🇸🇨🇦 USD/CAD | `1.42332` | — | — | — | — |
+| 🇳🇿🇺🇸 NZD/USD | `0.53791` | — | — | — | — |
+| 🇪🇺🇬🇧 EUR/GBP | `0.83358` | — | — | — | — |
 | 🇪🇺🇯🇵 EUR/JPY | — | — | — | — | — |
 | 🇬🇧🇯🇵 GBP/JPY | — | — | — | — | — |
 | 🇦🇺🇯🇵 AUD/JPY | — | — | — | — | — |
