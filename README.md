@@ -1,8 +1,8 @@
 # 📊 Live Forex Dashboard — Auto-Updated 2x Daily
 
-> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-12 06:16 UTC** (2026-12-12 11:46 AM IST)
+> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-12 23:33 UTC** (2026-12-13 05:03 AM IST)
 >
-> 🔄 Run ID: `20261212061620` — _(guarantees daily commit streak)_
+> 🔄 Run ID: `20261212233336` — _(guarantees daily commit streak)_
 >
 > *"Markets are never wrong — opinions often are."* — Jesse Livermore
 
@@ -12,10 +12,10 @@
 
 | Session | Hours (UTC) | Local Time | Status |
 |---------|-------------|------------|--------|
-| 🗼 Tokyo | 00:00 – 09:00 UTC | 03:16 PM | 🟢 **OPEN** |
-| 🇬🇧 London | 08:00 – 17:00 UTC | 06:16 AM | 🔴 Closed |
-| 🇺🇸 New York | 13:00 – 22:00 UTC | 01:16 AM | 🔴 Closed |
-| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 05:16 PM | 🟢 **OPEN** |
+| 🗼 Tokyo | 00:00 – 09:00 UTC | 08:33 AM | 🔴 Closed |
+| 🇬🇧 London | 08:00 – 17:00 UTC | 11:33 PM | 🔴 Closed |
+| 🇺🇸 New York | 13:00 – 22:00 UTC | 06:33 PM | 🔴 Closed |
+| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 10:33 AM | 🟢 **OPEN** |
 
 
 ## 🔥 Best Times to Trade (Session Overlaps)
@@ -33,14 +33,14 @@
 
 | Pair | Price | Day High | Day Low | Change | Sentiment |
 |------|-------|----------|---------|--------|-----------|
-| 🇪🇺🇺🇸 EUR/USD | `1.07830` | — | — | — | — |
-| 🇬🇧🇺🇸 GBP/USD | `1.29208` | — | — | — | — |
-| 🇺🇸🇯🇵 USD/JPY | `161.43` | — | — | — | — |
-| 🇺🇸🇨🇭 USD/CHF | `0.86377` | — | — | — | — |
-| 🇦🇺🇺🇸 AUD/USD | `0.65237` | — | — | — | — |
-| 🇺🇸🇨🇦 USD/CAD | `1.43815` | — | — | — | — |
-| 🇳🇿🇺🇸 NZD/USD | `0.53829` | — | — | — | — |
-| 🇪🇺🇬🇧 EUR/GBP | `0.83454` | — | — | — | — |
+| 🇪🇺🇺🇸 EUR/USD | `1.07864` | — | — | — | — |
+| 🇬🇧🇺🇸 GBP/USD | `1.29316` | — | — | — | — |
+| 🇺🇸🇯🇵 USD/JPY | `161.36` | — | — | — | — |
+| 🇺🇸🇨🇭 USD/CHF | `0.86231` | — | — | — | — |
+| 🇦🇺🇺🇸 AUD/USD | `0.65191` | — | — | — | — |
+| 🇺🇸🇨🇦 USD/CAD | `1.43865` | — | — | — | — |
+| 🇳🇿🇺🇸 NZD/USD | `0.53834` | — | — | — | — |
+| 🇪🇺🇬🇧 EUR/GBP | `0.83412` | — | — | — | — |
 | 🇪🇺🇯🇵 EUR/JPY | — | — | — | — | — |
 | 🇬🇧🇯🇵 GBP/JPY | — | — | — | — | — |
 | 🇦🇺🇯🇵 AUD/JPY | — | — | — | — | — |
