@@ -1,8 +1,8 @@
 # 📊 Live Forex Dashboard — Auto-Updated 2x Daily
 
-> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-16 21:28 UTC** (2026-12-17 02:58 AM IST)
+> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-17 14:47 UTC** (2026-12-17 08:17 PM IST)
 >
-> 🔄 Run ID: `20261216212834` — _(guarantees daily commit streak)_
+> 🔄 Run ID: `20261217144704` — _(guarantees daily commit streak)_
 >
 > *"Markets are never wrong — opinions often are."* — Jesse Livermore
 
@@ -12,10 +12,10 @@
 
 | Session | Hours (UTC) | Local Time | Status |
 |---------|-------------|------------|--------|
-| 🗼 Tokyo | 00:00 – 09:00 UTC | 06:28 AM | 🔴 Closed |
-| 🇬🇧 London | 08:00 – 17:00 UTC | 09:28 PM | 🔴 Closed |
-| 🇺🇸 New York | 13:00 – 22:00 UTC | 04:28 PM | 🟢 **OPEN** |
-| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 08:28 AM | 🔴 Closed |
+| 🗼 Tokyo | 00:00 – 09:00 UTC | 11:47 PM | 🔴 Closed |
+| 🇬🇧 London | 08:00 – 17:00 UTC | 02:47 PM | 🟢 **OPEN** |
+| 🇺🇸 New York | 13:00 – 22:00 UTC | 09:47 AM | 🟢 **OPEN** |
+| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 01:47 AM | 🔴 Closed |
 
 
 ## 🔥 Best Times to Trade (Session Overlaps)
@@ -33,23 +33,23 @@
 
 | Pair | Price | Day High | Day Low | Change | Sentiment |
 |------|-------|----------|---------|--------|-----------|
-| 🇪🇺🇺🇸 EUR/USD | `1.06678` | — | — | — | — |
-| 🇬🇧🇺🇸 GBP/USD | `1.27574` | — | — | — | — |
-| 🇺🇸🇯🇵 USD/JPY | `162.20` | — | — | — | — |
-| 🇺🇸🇨🇭 USD/CHF | `0.87300` | — | — | — | — |
-| 🇦🇺🇺🇸 AUD/USD | `0.63882` | — | — | — | — |
-| 🇺🇸🇨🇦 USD/CAD | `1.44817` | — | — | — | — |
-| 🇳🇿🇺🇸 NZD/USD | `0.53261` | — | — | — | — |
-| 🇪🇺🇬🇧 EUR/GBP | `0.83622` | — | — | — | — |
+| 🇪🇺🇺🇸 EUR/USD | `1.06910` | — | — | — | — |
+| 🇬🇧🇺🇸 GBP/USD | `1.27280` | — | — | — | — |
+| 🇺🇸🇯🇵 USD/JPY | `161.46` | — | — | — | — |
+| 🇺🇸🇨🇭 USD/CHF | `0.87145` | — | — | — | — |
+| 🇦🇺🇺🇸 AUD/USD | `0.64145` | — | — | — | — |
+| 🇺🇸🇨🇦 USD/CAD | `1.44660` | — | — | — | — |
+| 🇳🇿🇺🇸 NZD/USD | `0.53188` | — | — | — | — |
+| 🇪🇺🇬🇧 EUR/GBP | `0.83981` | — | — | — | — |
 | 🇪🇺🇯🇵 EUR/JPY | — | — | — | — | — |
-| 🇬🇧🇯🇵 GBP/JPY | — | — | — | — | — |
-| 🇦🇺🇯🇵 AUD/JPY | — | — | — | — | — |
-| 🇪🇺🇦🇺 EUR/AUD | — | — | — | — | — |
-| 🇬🇧🇦🇺 GBP/AUD | — | — | — | — | — |
-| 🇪🇺🇨🇦 EUR/CAD | — | — | — | — | — |
-| 🇺🇸🇹🇷 USD/TRY | — | — | — | — | — |
-| 🇺🇸🇿🇦 USD/ZAR | — | — | — | — | — |
-| 🇺🇸🇲🇽 USD/MXN | — | — | — | — | — |
+| 🇬🇧🇯🇵 GBP/JPY | `205.50` | 207.24 | 205.48 | 📉 -0.63% | 🔴 Bearish |
+| 🇦🇺🇯🇵 AUD/JPY | `103.61` | 104.01 | 103.53 | 📈 +0.01% | ⚪ Neutral |
+| 🇪🇺🇦🇺 EUR/AUD | `1.66645` | 1.67133 | 1.66310 | 📉 -0.23% | 🔴 Bearish |
+| 🇬🇧🇦🇺 GBP/AUD | `1.98309` | 1.99864 | 1.98210 | 📉 -0.66% | 🔴 Bearish |
+| 🇪🇺🇨🇦 EUR/CAD | `1.54687` | 1.54808 | 1.54368 | 📈 +0.17% | 🟢 Bullish |
+| 🇺🇸🇹🇷 USD/TRY | `51.31` | 51.32 | 51.25 | 📈 +0.07% | ⚪ Neutral |
+| 🇺🇸🇿🇦 USD/ZAR | `17.75` | 17.77 | 17.66 | 📈 +0.03% | ⚪ Neutral |
+| 🇺🇸🇲🇽 USD/MXN | `19.94` | 20.01 | 19.83 | 📉 -0.30% | 🔴 Bearish |
 | 🇺🇸🇸🇬 USD/SGD | — | — | — | — | — |
 | 🇺🇸🇭🇰 USD/HKD | — | — | — | — | — |
 | 🇺🇸🇳🇴 USD/NOK | — | — | — | — | — |
