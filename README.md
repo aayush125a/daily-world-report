@@ -1,8 +1,8 @@
 # 📊 Live Forex Dashboard — Auto-Updated 2x Daily
 
-> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-28 18:22 UTC** (2026-12-28 11:52 PM IST)
+> 🤖 Auto-committed by GitHub Actions • Last updated: **2026-12-28 23:08 UTC** (2026-12-29 04:38 AM IST)
 >
-> 🔄 Run ID: `20261228182244` — _(guarantees daily commit streak)_
+> 🔄 Run ID: `20261228230806` — _(guarantees daily commit streak)_
 >
 > *"Markets are never wrong — opinions often are."* — Jesse Livermore
 
@@ -12,10 +12,10 @@
 
 | Session | Hours (UTC) | Local Time | Status |
 |---------|-------------|------------|--------|
-| 🗼 Tokyo | 00:00 – 09:00 UTC | 03:22 AM | 🔴 Closed |
-| 🇬🇧 London | 08:00 – 17:00 UTC | 06:22 PM | 🔴 Closed |
-| 🇺🇸 New York | 13:00 – 22:00 UTC | 01:22 PM | 🟢 **OPEN** |
-| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 05:22 AM | 🔴 Closed |
+| 🗼 Tokyo | 00:00 – 09:00 UTC | 08:08 AM | 🔴 Closed |
+| 🇬🇧 London | 08:00 – 17:00 UTC | 11:08 PM | 🔴 Closed |
+| 🇺🇸 New York | 13:00 – 22:00 UTC | 06:08 PM | 🔴 Closed |
+| 🇦🇺 Sydney | 22:00 – 07:00 UTC | 10:08 AM | 🟢 **OPEN** |
 
 
 ## 🔥 Best Times to Trade (Session Overlaps)
@@ -33,14 +33,14 @@
 
 | Pair | Price | Day High | Day Low | Change | Sentiment |
 |------|-------|----------|---------|--------|-----------|
-| 🇪🇺🇺🇸 EUR/USD | `1.06668` | — | — | — | — |
-| 🇬🇧🇺🇸 GBP/USD | `1.27608` | — | — | — | — |
-| 🇺🇸🇯🇵 USD/JPY | `162.73` | — | — | — | — |
-| 🇺🇸🇨🇭 USD/CHF | `0.86534` | — | — | — | — |
-| 🇦🇺🇺🇸 AUD/USD | `0.65022` | — | — | — | — |
-| 🇺🇸🇨🇦 USD/CAD | `1.43715` | — | — | — | — |
-| 🇳🇿🇺🇸 NZD/USD | `0.53711` | — | — | — | — |
-| 🇪🇺🇬🇧 EUR/GBP | `0.83590` | — | — | — | — |
+| 🇪🇺🇺🇸 EUR/USD | `1.06690` | 1.06732 | 1.06663 | 📉 -0.04% | ⚪ Neutral |
+| 🇬🇧🇺🇸 GBP/USD | `1.27724` | 1.27768 | 1.27676 | 📉 -0.03% | ⚪ Neutral |
+| 🇺🇸🇯🇵 USD/JPY | `162.71` | 162.78 | 162.61 | 📈 +0.05% | ⚪ Neutral |
+| 🇺🇸🇨🇭 USD/CHF | `0.86501` | — | — | — | — |
+| 🇦🇺🇺🇸 AUD/USD | `0.65096` | — | — | — | — |
+| 🇺🇸🇨🇦 USD/CAD | `1.43539` | — | — | — | — |
+| 🇳🇿🇺🇸 NZD/USD | `0.53776` | — | — | — | — |
+| 🇪🇺🇬🇧 EUR/GBP | `0.83534` | — | — | — | — |
 | 🇪🇺🇯🇵 EUR/JPY | — | — | — | — | — |
 | 🇬🇧🇯🇵 GBP/JPY | — | — | — | — | — |
 | 🇦🇺🇯🇵 AUD/JPY | — | — | — | — | — |
@@ -51,10 +51,10 @@
 | 🇺🇸🇿🇦 USD/ZAR | — | — | — | — | — |
 | 🇺🇸🇲🇽 USD/MXN | — | — | — | — | — |
 | 🇺🇸🇸🇬 USD/SGD | — | — | — | — | — |
-| 🇺🇸🇭🇰 USD/HKD | — | — | — | — | — |
-| 🇺🇸🇳🇴 USD/NOK | — | — | — | — | — |
-| 🇺🇸🇸🇪 USD/SEK | — | — | — | — | — |
-| 🥇🇺🇸 XAU/USD | — | — | — | — | — |
+| 🇺🇸🇭🇰 USD/HKD | `7.83807` | — | — | — | — |
+| 🇺🇸🇳🇴 USD/NOK | `9.94491` | — | — | — | — |
+| 🇺🇸🇸🇪 USD/SEK | `10.51` | — | — | — | — |
+| 🥇🇺🇸 XAU/USD | `3593.37` | — | — | — | — |
 | 🥈🇺🇸 XAG/USD | — | — | — | — | — |
 
 > 📡 Data sourced from [Twelve Data](https://twelvedata.com) • Prices update 2x daily at 08:00 & 13:00 UTC
